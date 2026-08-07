@@ -186,9 +186,9 @@ Customers are classified into three categories based on predicted churn probabil
 
 B.Tech – Data Science
 
-GitHub: https://github.com/your-github-username
+GitHub: https://github.com/KetanSaini7
 
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
+LinkedIn: https://www.linkedin.com/in/ketan-saini-9123b5324/
 
 ---
 
